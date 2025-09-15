@@ -1,0 +1,4 @@
+entrypoint: Home.py
+framework: streamlit
+python_version: "3.10"
+requirements: requirements.txt
